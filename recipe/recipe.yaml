@@ -3,7 +3,7 @@ schema_version: 1
 
 context:
   name: "pipefunc"
-  version: "0.93.5"
+  version: "0.94.0"
   python_min: "3.11"
 
 recipe:
@@ -12,7 +12,7 @@ recipe:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/pipefunc-${{ version }}.tar.gz
-  sha256: df0297330e39c2a727793cfdca59205dece3ad08399a1a888ecb2bdce71617c9
+  sha256: d1d16e357ad6329398f6081862f576166200ee3dfcc0d28de290792f91bdb812
 
 build:
   number: 0
