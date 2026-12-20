@@ -5,7 +5,7 @@ conda_build:
   error_overlinking: true
 conda_forge_output_validation: true
 bot:
-  inspection: update-grayskull
+  inspection: update
   automerge: true
 conda_install_tool: pixi
 conda_build_tool: rattler-build
